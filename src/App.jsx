@@ -57,6 +57,8 @@ function App() {
           <Route path="messages" element={<MessagesPage />} />
           <Route path="orders" element={<OrdersPage />} />
           <Route path="settings" element={<SettingsPage />} />
+          <Route path="customers" element={<div>Customers Page</div>} />
+<Route path="sales" element={<div>Sales Page</div>} />
         </Route>
 
         {/* User Routes - Only for customer role */}
